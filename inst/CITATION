@@ -1,0 +1,10 @@
+citHeader("To cite timenma in publications, please use:")
+
+bibentry(
+  bibtype  = "Manual",
+  title    = "timenma: Time-Course Network Meta-Analysis (Frequentist)",
+  author   = person("Yuuki", "Furukawa"),
+  year     = "2026",
+  note     = "R package version 0.1.0-beta",
+  url      = "https://github.com/ykfrkw/timenma"
+)

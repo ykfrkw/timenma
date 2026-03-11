@@ -1,0 +1,29 @@
+Package: timenma
+Type: Package
+Title: Time-Course Network Meta-Analysis (Frequentist)
+Version: 0.1.0-beta
+Date: 2026-03-11
+Authors@R: person("Yuuki", "Furukawa", role = c("aut", "cre"),
+    email = "furukawa.y.psy@gmail.com",
+    comment = c(ORCID = "0000-0003-1317-0220"))
+Description: Fits frequentist time-course network meta-analysis (TC-NMA) models
+    using a netmeta-style input grammar. Supports polynomial and spline
+    time-course functions, handles change-from-baseline and absolute-value
+    outcomes (including mixed within the same network), and accounts for
+    within-study temporal correlation and multi-arm covariance. Estimation
+    is performed via metafor::rma.mv() (REML or ML).
+    NOTE: This package is in beta. The API may change without notice.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 4.0.0)
+Imports:
+    metafor (>= 3.0.0),
+    splines
+Suggests:
+    ggplot2,
+    testthat
+RoxygenNote: 7.0.0
+BugReports: https://github.com/ykfrkw/timenma/issues
+URL: https://github.com/ykfrkw/timenma

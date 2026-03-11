@@ -1,0 +1,13 @@
+export(timenma)
+export(tc_pairwise)
+export(tpoly)
+export(tspline)
+export(predict.timenma)
+export(print.timenma)
+export(summary.timenma)
+export(plot.timenma_predict)
+export(coef.timenma)
+export(vcov.timenma)
+
+importFrom(metafor, rma.mv)
+importFrom(splines, bs, ns)

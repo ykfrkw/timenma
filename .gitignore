@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+Rplots.pdf
+*.pdf
+*.png
+inst/doc
+vignettes/*.html
+vignettes/*.pdf
